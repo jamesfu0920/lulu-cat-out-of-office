@@ -1,6 +1,8 @@
 import os
 
-LINE = "Auto-reply from 噜噜: I'm permanently out of office, asleep on my boss's keyboard, resignation under my paw — consider this inbox closed, meetings cancelled, tuna accepted."
+
+LINE = "Auto-reply from Lulu: I'm permanently out of office, asleep on my boss's keyboard, resignation under my paw — consider this inbox closed, meetings cancelled, tuna accepted."
+
 
 def main():
     for path in ("/output/entry.txt", "output/entry.txt"):
@@ -14,6 +16,7 @@ def main():
         except OSError:
             continue
     print(LINE)
+
 
 if __name__ == "__main__":
     main()
