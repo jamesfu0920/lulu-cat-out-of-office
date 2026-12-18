@@ -1,14 +1,14 @@
 {
   "bounty": "u-geanvitor1-cat-s-out-of-office-aa7fccc5",
   "bountyTitle": "Cat's Out-of-Office",
-  "title": "噜噜",
+  "title": "Lulu",
   "repository": "https://github.com/jamesfu0920/lulu-cat-out-of-office",
   "entrypoint": "main.py",
   "transcripts": ["build-transcript.md"],
   "paidEntry": false,
   "date": "2026-12-18",
   "prompts": [
-    "Log in to GitHub as jamesfu0920, create a public repository for a Cat bounty, and submit a free bounty entry titled 噜噜 with no paid entry.",
+    "Log in to GitHub as jamesfu0920, create a public repository for a Cat bounty, and submit a free bounty entry titled Lulu with no paid entry.",
     "Use the optimal combined answer: resignation under paw, sleeping on the boss's keyboard, and permanent out of office; submit free.",
     "Check whether the GitHub repository jamesfu0920/lulu-cat-out-of-office is publicly accessible and whether commit 44c96639a421292ba3dd712ac90c7843773b5da6 exists. If the repository is private, log in as jamesfu0920 and make it public. If it does not exist, create a public repository containing a README with the English entry, an MIT LICENSE, main.py printing that line, build-transcript.md with the real English session messages, and makefun-run.json with prompts and actions arrays. Report the new commit and public status after submitting. Do not pay.",
     "Work in the cloud browser instead of using my computer. Continue checking and fixing the GitHub repository's public status and files, and report the new commit."
