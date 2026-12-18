@@ -2,12 +2,12 @@
 
 Date: 2026-12-18 (Asia/Shanghai)
 Bounty: Cat's Out-of-Office on make.fun
-Entry title: 噜噜
+Entry title: Lulu
 Repository: jamesfu0920/lulu-cat-out-of-office (public)
 
 ## English session messages
 
-User: Log in to GitHub as jamesfu0920, create a public repository for a Cat bounty, and submit a free bounty entry titled 噜噜 with no paid entry.
+User: Log in to GitHub as jamesfu0920, create a public repository for a Cat bounty, and submit a free bounty entry titled Lulu with no paid entry.
 
 User: Use the optimal combined answer: resignation under paw, sleeping on the boss's keyboard, and permanent out of office; submit free.
 
