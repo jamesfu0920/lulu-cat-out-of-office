@@ -1,6 +1,6 @@
 import os
 
-LINE = "Auto-reply from 噜噜: my human is on vacation and left me in charge; I've read your email by sitting on it, cancelled all meetings, and filed urgent matters under the sofa."
+LINE = "Auto-reply from 噜噜: I'm permanently out of office, asleep on my boss's keyboard, resignation under my paw — consider this inbox closed, meetings cancelled, tuna accepted."
 
 def main():
     for path in ("/output/entry.txt", "output/entry.txt"):
