@@ -1,0 +1,10 @@
+{
+  "bounty": "u-geanvitor1-cat-s-out-of-office-aa7fccc5",
+  "bountyTitle": "Cat's Out-of-Office",
+  "title": "噜噜",
+  "repository": "https://github.com/jamesfu0920/lulu-cat-out-of-office",
+  "entrypoint": "main.py",
+  "transcripts": ["build-transcript.md"],
+  "paidEntry": false,
+  "date": "2026-12-18"
+}
